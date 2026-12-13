@@ -11,8 +11,8 @@ return [
         'host'    => '127.0.0.1',
         'port'    => 3306,
         'name'    => 'cybersec2027',
-        'user'    => 'cybersec_app',
-        'pass'    => 'CHANGE_ME',
+        'user'    => 'ycf0xx',
+        'pass'    => 'ycfxm/1humbli0',
         'charset' => 'utf8mb4',
     ],
 
@@ -21,7 +21,7 @@ return [
         'base_url' => '/CyberSec2027',
         // Show detailed errors (development only). Keep false in production.
         'debug'    => false,
-        'timezone' => 'Europe/Berlin',
+        'timezone' => 'Africa/Algiers',
     ],
 
     'session' => [

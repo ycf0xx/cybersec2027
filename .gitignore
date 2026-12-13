@@ -1,5 +1,5 @@
 # Local configuration with database credentials
-includes/config.php
+# includes/config.php
 
 # User uploads (personal data) — keep the folders and their protection only
 uploads/certificats/*
